@@ -1,0 +1,22 @@
+# Weather Tools - Python Dependencies
+# Required packages for weather data collection and reporting
+
+# HTTP and API
+requests>=2.31.0
+
+# Data Processing & Analysis
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Scheduling & Task Management
+APScheduler>=3.10.0
+
+# Utilities
+python-dateutil>=2.8.2
+
+# Testing & Quality
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# JSON & Data Formats
+PyYAML>=6.0
