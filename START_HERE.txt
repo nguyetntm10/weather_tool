@@ -1,0 +1,21 @@
+WEATHER TOOLS - START HERE
+================================================================================
+
+1. First-time setup:
+   Read INSTALLATION.md
+
+2. Fastest way to run the project:
+   Read QUICK_START.md
+
+3. Test and verification commands:
+   Read TESTING_GUIDE.md
+
+4. Codebase layout and key files:
+   Read PROJECT_STRUCTURE.md
+
+Documentation:
+   README.md              Main project overview
+   INSTALLATION.md         One-time environment setup
+   QUICK_START.md          Run the app after setup
+   PROJECT_STRUCTURE.md    Architecture and file map
+   TESTING_GUIDE.md        Verification and test commands
