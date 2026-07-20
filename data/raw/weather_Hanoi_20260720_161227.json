@@ -1,0 +1,507 @@
+{
+  "location": "Hanoi",
+  "date_range": "Monday, July 20 - Wednesday, July 29",
+  "retrieved_at": "2026-07-20T16:12:27.618437",
+  "forecast_data": [
+    {
+      "day_index": 1,
+      "date": "Monday, July 20",
+      "day": {
+        "hi_temperature_f": 90.0,
+        "hi_temperature_c": 32.2,
+        "condition": "Rain",
+        "long_phrase": "Solid cloud cover; a shower in spots this morning followed by rain and drizzle this afternoon",
+        "realfeel_f": 106.0,
+        "morning": {
+          "temperature_f": 81.0,
+          "temperature_c": 27.2,
+          "condition": "Rain",
+          "long_phrase": "Solid cloud cover; a shower in spots this morning followed by rain and drizzle this afternoon",
+          "realfeel_f": 106.0,
+          "humidity": 77.0
+        },
+        "afternoon": {
+          "temperature_f": 90.0,
+          "temperature_c": 32.2,
+          "condition": "Rain",
+          "long_phrase": "Solid cloud cover; a shower in spots this morning followed by rain and drizzle this afternoon",
+          "realfeel_f": 106.0,
+          "humidity": 77.0
+        }
+      },
+      "night": {
+        "lo_temperature_f": 81.0,
+        "lo_temperature_c": 27.2,
+        "condition": "Rain",
+        "long_phrase": "Rain most of the time",
+        "realfeel_f": 88.0,
+        "evening": {
+          "temperature_f": 90.0,
+          "temperature_c": 32.2,
+          "condition": "Rain",
+          "long_phrase": "Rain most of the time",
+          "realfeel_f": 88.0,
+          "humidity": 82.0
+        },
+        "overnight": {
+          "temperature_f": 81.0,
+          "temperature_c": 27.2,
+          "condition": "Rain",
+          "long_phrase": "Rain most of the time",
+          "realfeel_f": 88.0,
+          "humidity": 82.0
+        }
+      }
+    },
+    {
+      "day_index": 2,
+      "date": "Tuesday, July 21",
+      "day": {
+        "hi_temperature_f": 92.0,
+        "hi_temperature_c": 33.3,
+        "condition": "Showers",
+        "long_phrase": "Continued cloudy with a little rain in the afternoon",
+        "realfeel_f": 105.0,
+        "morning": {
+          "temperature_f": 80.0,
+          "temperature_c": 26.7,
+          "condition": "Showers",
+          "long_phrase": "Continued cloudy with a little rain in the afternoon",
+          "realfeel_f": 105.0,
+          "humidity": 70.0
+        },
+        "afternoon": {
+          "temperature_f": 92.0,
+          "temperature_c": 33.3,
+          "condition": "Showers",
+          "long_phrase": "Continued cloudy with a little rain in the afternoon",
+          "realfeel_f": 105.0,
+          "humidity": 70.0
+        }
+      },
+      "night": {
+        "lo_temperature_f": 80.0,
+        "lo_temperature_c": 26.7,
+        "condition": "Partly cloudy",
+        "long_phrase": "Clearing",
+        "realfeel_f": 91.0,
+        "evening": {
+          "temperature_f": 92.0,
+          "temperature_c": 33.3,
+          "condition": "Partly cloudy",
+          "long_phrase": "Clearing",
+          "realfeel_f": 91.0,
+          "humidity": 82.0
+        },
+        "overnight": {
+          "temperature_f": 80.0,
+          "temperature_c": 26.7,
+          "condition": "Partly cloudy",
+          "long_phrase": "Clearing",
+          "realfeel_f": 91.0,
+          "humidity": 82.0
+        }
+      }
+    },
+    {
+      "day_index": 3,
+      "date": "Wednesday, July 22",
+      "day": {
+        "hi_temperature_f": 94.0,
+        "hi_temperature_c": 34.4,
+        "condition": "Showers",
+        "long_phrase": "Mostly cloudy with a little rain in the afternoon",
+        "realfeel_f": 110.0,
+        "morning": {
+          "temperature_f": 81.0,
+          "temperature_c": 27.2,
+          "condition": "Showers",
+          "long_phrase": "Mostly cloudy with a little rain in the afternoon",
+          "realfeel_f": 110.0,
+          "humidity": 67.0
+        },
+        "afternoon": {
+          "temperature_f": 94.0,
+          "temperature_c": 34.4,
+          "condition": "Showers",
+          "long_phrase": "Mostly cloudy with a little rain in the afternoon",
+          "realfeel_f": 110.0,
+          "humidity": 67.0
+        }
+      },
+      "night": {
+        "lo_temperature_f": 81.0,
+        "lo_temperature_c": 27.2,
+        "condition": "Partly cloudy w/ t-storms",
+        "long_phrase": "Partly cloudy with a couple of thunderstorms, mainly late",
+        "realfeel_f": 89.0,
+        "evening": {
+          "temperature_f": 94.0,
+          "temperature_c": 34.4,
+          "condition": "Partly cloudy w/ t-storms",
+          "long_phrase": "Partly cloudy with a couple of thunderstorms, mainly late",
+          "realfeel_f": 89.0,
+          "humidity": 83.0
+        },
+        "overnight": {
+          "temperature_f": 81.0,
+          "temperature_c": 27.2,
+          "condition": "Partly cloudy w/ t-storms",
+          "long_phrase": "Partly cloudy with a couple of thunderstorms, mainly late",
+          "realfeel_f": 89.0,
+          "humidity": 83.0
+        }
+      }
+    },
+    {
+      "day_index": 4,
+      "date": "Thursday, July 23",
+      "day": {
+        "hi_temperature_f": 92.0,
+        "hi_temperature_c": 33.3,
+        "condition": "Thunderstorms",
+        "long_phrase": "Cloudy; morning showers followed by a couple of thunderstorms in the afternoon",
+        "realfeel_f": 106.0,
+        "morning": {
+          "temperature_f": 80.0,
+          "temperature_c": 26.7,
+          "condition": "Thunderstorms",
+          "long_phrase": "Cloudy; morning showers followed by a couple of thunderstorms in the afternoon",
+          "realfeel_f": 106.0,
+          "humidity": 72.0
+        },
+        "afternoon": {
+          "temperature_f": 92.0,
+          "temperature_c": 33.3,
+          "condition": "Thunderstorms",
+          "long_phrase": "Cloudy; morning showers followed by a couple of thunderstorms in the afternoon",
+          "realfeel_f": 106.0,
+          "humidity": 72.0
+        }
+      },
+      "night": {
+        "lo_temperature_f": 80.0,
+        "lo_temperature_c": 26.7,
+        "condition": "Thunderstorms",
+        "long_phrase": "Mostly cloudy with periods of rain and a thunderstorm",
+        "realfeel_f": 87.0,
+        "evening": {
+          "temperature_f": 92.0,
+          "temperature_c": 33.3,
+          "condition": "Thunderstorms",
+          "long_phrase": "Mostly cloudy with periods of rain and a thunderstorm",
+          "realfeel_f": 87.0,
+          "humidity": 85.0
+        },
+        "overnight": {
+          "temperature_f": 80.0,
+          "temperature_c": 26.7,
+          "condition": "Thunderstorms",
+          "long_phrase": "Mostly cloudy with periods of rain and a thunderstorm",
+          "realfeel_f": 87.0,
+          "humidity": 85.0
+        }
+      }
+    },
+    {
+      "day_index": 5,
+      "date": "Friday, July 24",
+      "day": {
+        "hi_temperature_f": 89.0,
+        "hi_temperature_c": 31.7,
+        "condition": "Showers",
+        "long_phrase": "Cloudy with a little rain",
+        "realfeel_f": 106.0,
+        "morning": {
+          "temperature_f": 79.0,
+          "temperature_c": 26.1,
+          "condition": "Showers",
+          "long_phrase": "Cloudy with a little rain",
+          "realfeel_f": 106.0,
+          "humidity": 80.0
+        },
+        "afternoon": {
+          "temperature_f": 89.0,
+          "temperature_c": 31.7,
+          "condition": "Showers",
+          "long_phrase": "Cloudy with a little rain",
+          "realfeel_f": 106.0,
+          "humidity": 80.0
+        }
+      },
+      "night": {
+        "lo_temperature_f": 79.0,
+        "lo_temperature_c": 26.1,
+        "condition": "Cloudy",
+        "long_phrase": "Cloudy with a thunderstorm in parts of the area late",
+        "realfeel_f": 84.0,
+        "evening": {
+          "temperature_f": 89.0,
+          "temperature_c": 31.7,
+          "condition": "Cloudy",
+          "long_phrase": "Cloudy with a thunderstorm in parts of the area late",
+          "realfeel_f": 84.0,
+          "humidity": 88.0
+        },
+        "overnight": {
+          "temperature_f": 79.0,
+          "temperature_c": 26.1,
+          "condition": "Cloudy",
+          "long_phrase": "Cloudy with a thunderstorm in parts of the area late",
+          "realfeel_f": 84.0,
+          "humidity": 88.0
+        }
+      }
+    },
+    {
+      "day_index": 6,
+      "date": "Saturday, July 25",
+      "day": {
+        "hi_temperature_f": 91.0,
+        "hi_temperature_c": 32.8,
+        "condition": "Showers",
+        "long_phrase": "Remaining cloudy with a little rain",
+        "realfeel_f": 103.0,
+        "morning": {
+          "temperature_f": 79.0,
+          "temperature_c": 26.1,
+          "condition": "Showers",
+          "long_phrase": "Remaining cloudy with a little rain",
+          "realfeel_f": 103.0,
+          "humidity": 73.0
+        },
+        "afternoon": {
+          "temperature_f": 91.0,
+          "temperature_c": 32.8,
+          "condition": "Showers",
+          "long_phrase": "Remaining cloudy with a little rain",
+          "realfeel_f": 103.0,
+          "humidity": 73.0
+        }
+      },
+      "night": {
+        "lo_temperature_f": 79.0,
+        "lo_temperature_c": 26.1,
+        "condition": "Showers",
+        "long_phrase": "Mostly cloudy; occasional evening rain and a thunderstorm followed by a thunderstorm in spots late",
+        "realfeel_f": 88.0,
+        "evening": {
+          "temperature_f": 91.0,
+          "temperature_c": 32.8,
+          "condition": "Showers",
+          "long_phrase": "Mostly cloudy; occasional evening rain and a thunderstorm followed by a thunderstorm in spots late",
+          "realfeel_f": 88.0,
+          "humidity": 84.0
+        },
+        "overnight": {
+          "temperature_f": 79.0,
+          "temperature_c": 26.1,
+          "condition": "Showers",
+          "long_phrase": "Mostly cloudy; occasional evening rain and a thunderstorm followed by a thunderstorm in spots late",
+          "realfeel_f": 88.0,
+          "humidity": 84.0
+        }
+      }
+    },
+    {
+      "day_index": 7,
+      "date": "Sunday, July 26",
+      "day": {
+        "hi_temperature_f": 95.0,
+        "hi_temperature_c": 35.0,
+        "condition": "Mostly cloudy w/ showers",
+        "long_phrase": "A little morning rain; otherwise, clouds giving way to some sun",
+        "realfeel_f": 112.0,
+        "morning": {
+          "temperature_f": 80.0,
+          "temperature_c": 26.7,
+          "condition": "Mostly cloudy w/ showers",
+          "long_phrase": "A little morning rain; otherwise, clouds giving way to some sun",
+          "realfeel_f": 112.0,
+          "humidity": 66.0
+        },
+        "afternoon": {
+          "temperature_f": 95.0,
+          "temperature_c": 35.0,
+          "condition": "Mostly cloudy w/ showers",
+          "long_phrase": "A little morning rain; otherwise, clouds giving way to some sun",
+          "realfeel_f": 112.0,
+          "humidity": 66.0
+        }
+      },
+      "night": {
+        "lo_temperature_f": 80.0,
+        "lo_temperature_c": 26.7,
+        "condition": "Partly cloudy w/ t-storms",
+        "long_phrase": "Partly cloudy with a couple of thunderstorms late",
+        "realfeel_f": 86.0,
+        "evening": {
+          "temperature_f": 95.0,
+          "temperature_c": 35.0,
+          "condition": "Partly cloudy w/ t-storms",
+          "long_phrase": "Partly cloudy with a couple of thunderstorms late",
+          "realfeel_f": 86.0,
+          "humidity": 81.0
+        },
+        "overnight": {
+          "temperature_f": 80.0,
+          "temperature_c": 26.7,
+          "condition": "Partly cloudy w/ t-storms",
+          "long_phrase": "Partly cloudy with a couple of thunderstorms late",
+          "realfeel_f": 86.0,
+          "humidity": 81.0
+        }
+      }
+    },
+    {
+      "day_index": 8,
+      "date": "Monday, July 27",
+      "day": {
+        "hi_temperature_f": 98.0,
+        "hi_temperature_c": 36.7,
+        "condition": "Intermittent clouds",
+        "long_phrase": "A morning thunderstorm in parts of the area; otherwise, very warm with intervals of clouds and sunshine",
+        "realfeel_f": 116.0,
+        "morning": {
+          "temperature_f": 82.0,
+          "temperature_c": 27.8,
+          "condition": "Intermittent clouds",
+          "long_phrase": "A morning thunderstorm in parts of the area; otherwise, very warm with intervals of clouds and sunshine",
+          "realfeel_f": 116.0,
+          "humidity": 61.0
+        },
+        "afternoon": {
+          "temperature_f": 98.0,
+          "temperature_c": 36.7,
+          "condition": "Intermittent clouds",
+          "long_phrase": "A morning thunderstorm in parts of the area; otherwise, very warm with intervals of clouds and sunshine",
+          "realfeel_f": 116.0,
+          "humidity": 61.0
+        }
+      },
+      "night": {
+        "lo_temperature_f": 82.0,
+        "lo_temperature_c": 27.8,
+        "condition": "Cloudy",
+        "long_phrase": "Cloudy with a thunderstorm late",
+        "realfeel_f": 92.0,
+        "evening": {
+          "temperature_f": 98.0,
+          "temperature_c": 36.7,
+          "condition": "Cloudy",
+          "long_phrase": "Cloudy with a thunderstorm late",
+          "realfeel_f": 92.0,
+          "humidity": 74.0
+        },
+        "overnight": {
+          "temperature_f": 82.0,
+          "temperature_c": 27.8,
+          "condition": "Cloudy",
+          "long_phrase": "Cloudy with a thunderstorm late",
+          "realfeel_f": 92.0,
+          "humidity": 74.0
+        }
+      }
+    },
+    {
+      "day_index": 9,
+      "date": "Tuesday, July 28",
+      "day": {
+        "hi_temperature_f": 101.0,
+        "hi_temperature_c": 38.3,
+        "condition": "Cloudy",
+        "long_phrase": "Cloudy and hot with a stray thunderstorm",
+        "realfeel_f": 115.0,
+        "morning": {
+          "temperature_f": 83.0,
+          "temperature_c": 28.3,
+          "condition": "Cloudy",
+          "long_phrase": "Cloudy and hot with a stray thunderstorm",
+          "realfeel_f": 115.0,
+          "humidity": 62.0
+        },
+        "afternoon": {
+          "temperature_f": 101.0,
+          "temperature_c": 38.3,
+          "condition": "Cloudy",
+          "long_phrase": "Cloudy and hot with a stray thunderstorm",
+          "realfeel_f": 115.0,
+          "humidity": 62.0
+        }
+      },
+      "night": {
+        "lo_temperature_f": 83.0,
+        "lo_temperature_c": 28.3,
+        "condition": "Thunderstorms",
+        "long_phrase": "Cloudy with a couple of thunderstorms late",
+        "realfeel_f": 89.0,
+        "evening": {
+          "temperature_f": 101.0,
+          "temperature_c": 38.3,
+          "condition": "Thunderstorms",
+          "long_phrase": "Cloudy with a couple of thunderstorms late",
+          "realfeel_f": 89.0,
+          "humidity": 71.0
+        },
+        "overnight": {
+          "temperature_f": 83.0,
+          "temperature_c": 28.3,
+          "condition": "Thunderstorms",
+          "long_phrase": "Cloudy with a couple of thunderstorms late",
+          "realfeel_f": 89.0,
+          "humidity": 71.0
+        }
+      }
+    },
+    {
+      "day_index": 10,
+      "date": "Wednesday, July 29",
+      "day": {
+        "hi_temperature_f": 97.0,
+        "hi_temperature_c": 36.1,
+        "condition": "Showers",
+        "long_phrase": "Cloudy and very warm; a morning thunderstorm in parts of the area followed by a little rain in the afternoon",
+        "realfeel_f": 111.0,
+        "morning": {
+          "temperature_f": 84.0,
+          "temperature_c": 28.9,
+          "condition": "Showers",
+          "long_phrase": "Cloudy and very warm; a morning thunderstorm in parts of the area followed by a little rain in the afternoon",
+          "realfeel_f": 111.0,
+          "humidity": 63.0
+        },
+        "afternoon": {
+          "temperature_f": 97.0,
+          "temperature_c": 36.1,
+          "condition": "Showers",
+          "long_phrase": "Cloudy and very warm; a morning thunderstorm in parts of the area followed by a little rain in the afternoon",
+          "realfeel_f": 111.0,
+          "humidity": 63.0
+        }
+      },
+      "night": {
+        "lo_temperature_f": 84.0,
+        "lo_temperature_c": 28.9,
+        "condition": "Thunderstorms",
+        "long_phrase": "Overcast; a couple of thunderstorms in the evening followed by a couple of showers late",
+        "realfeel_f": 96.0,
+        "evening": {
+          "temperature_f": 97.0,
+          "temperature_c": 36.1,
+          "condition": "Thunderstorms",
+          "long_phrase": "Overcast; a couple of thunderstorms in the evening followed by a couple of showers late",
+          "realfeel_f": 96.0,
+          "humidity": 74.0
+        },
+        "overnight": {
+          "temperature_f": 84.0,
+          "temperature_c": 28.9,
+          "condition": "Thunderstorms",
+          "long_phrase": "Overcast; a couple of thunderstorms in the evening followed by a couple of showers late",
+          "realfeel_f": 96.0,
+          "humidity": 74.0
+        }
+      }
+    }
+  ]
+}

@@ -63,8 +63,10 @@ class ApiTestRunner:
         if not days:
             return ApiTestResult("contract_schema_required_fields", False, "No data to validate schema")
 
-        required_day_fields = {"day_index", "date", "morning", "afternoon", "evening", "overnight"}
+        required_day_fields = {"day_index", "date", "day", "night"}
         required_period_fields = {"temperature_f", "temperature_c", "condition", "realfeel_f", "humidity"}
+
+        sub_periods = (("day", "morning"), ("day", "afternoon"), ("night", "evening"), ("night", "overnight"))
 
         for idx, day in enumerate(days, start=1):
             missing_day = required_day_fields - set(day.keys())
@@ -75,23 +77,24 @@ class ApiTestRunner:
                     f"Day {idx} missing fields: {sorted(missing_day)}",
                 )
 
-            for period_name in ["morning", "afternoon", "evening", "overnight"]:
-                period = day.get(period_name, {})
+            for block_name, period_name in sub_periods:
+                period = day.get(block_name, {}).get(period_name, {})
                 missing_period = required_period_fields - set(period.keys())
                 if missing_period:
                     return ApiTestResult(
                         "contract_schema_required_fields",
                         False,
-                        f"Day {idx} period '{period_name}' missing: {sorted(missing_period)}",
+                        f"Day {idx} {block_name}/{period_name} missing: {sorted(missing_period)}",
                     )
 
         return ApiTestResult("contract_schema_required_fields", True, "All required fields are present")
 
     def _business_rule_test(self, days: List[Dict]) -> ApiTestResult:
         checked = 0
+        sub_periods = (("day", "morning"), ("day", "afternoon"), ("night", "evening"), ("night", "overnight"))
         for day in days:
-            for period_name in ["morning", "afternoon", "evening", "overnight"]:
-                period = day.get(period_name, {})
+            for block_name, period_name in sub_periods:
+                period = day.get(block_name, {}).get(period_name, {})
                 temp_f = period.get("temperature_f")
                 temp_c = period.get("temperature_c")
                 humidity = period.get("humidity")
@@ -102,7 +105,7 @@ class ApiTestRunner:
                         return ApiTestResult(
                             "business_temperature_consistency",
                             False,
-                            f"Mismatch F/C at {day.get('date')} {period_name}: {temp_f}F vs {temp_c}C",
+                            f"Mismatch F/C at {day.get('date')} {block_name}/{period_name}: {temp_f}F vs {temp_c}C",
                         )
                     checked += 1
 
@@ -110,7 +113,7 @@ class ApiTestRunner:
                     return ApiTestResult(
                         "business_temperature_consistency",
                         False,
-                        f"Humidity out of range at {day.get('date')} {period_name}: {humidity}",
+                        f"Humidity out of range at {day.get('date')} {block_name}/{period_name}: {humidity}",
                     )
 
         if checked == 0:

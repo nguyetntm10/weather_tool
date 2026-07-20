@@ -31,8 +31,17 @@ class TestAccuWeatherApiLive(unittest.TestCase):
 
         for day in days:
             self.assertIn("date", day)
-            for period_name in ("morning", "afternoon", "evening", "overnight"):
-                period = day[period_name]
+            self.assertIn("day", day)
+            self.assertIn("night", day)
+
+            sub_periods = (
+                ("day", "morning"),
+                ("day", "afternoon"),
+                ("night", "evening"),
+                ("night", "overnight"),
+            )
+            for block_name, period_name in sub_periods:
+                period = day[block_name][period_name]
                 self.assertIn("temperature_f", period)
                 self.assertIn("temperature_c", period)
 
@@ -43,7 +52,7 @@ class TestAccuWeatherApiLive(unittest.TestCase):
                     expected_c = round((temp_f - 32) * 5 / 9, 1)
                     self.assertAlmostEqual(
                         temp_c, expected_c, delta=0.2,
-                        msg=f"C/F mismatch in {day['date']} {period_name}: "
+                        msg=f"C/F mismatch in {day['date']} {block_name}/{period_name}: "
                             f"{temp_f}F vs {temp_c}C (expected ~{expected_c}C)",
                     )
 

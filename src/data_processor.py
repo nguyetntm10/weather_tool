@@ -38,13 +38,29 @@ class DataProcessor:
     def _process_single_day(self, day_data: Dict) -> Optional[Dict]:
         """Process single day data"""
         try:
+            raw_day = day_data.get("day", {})
+            raw_night = day_data.get("night", {})
             processed = {
                 "date": day_data.get("date", "Unknown"),
                 "day_index": day_data.get("day_index", 0),
-                "morning": self._process_period(day_data.get("morning", {})),
-                "afternoon": self._process_period(day_data.get("afternoon", {})),
-                "evening": self._process_period(day_data.get("evening", {})),
-                "overnight": self._process_period(day_data.get("overnight", {}))
+                "day": {
+                    "hi_temperature_f": raw_day.get("hi_temperature_f"),
+                    "hi_temperature_c": raw_day.get("hi_temperature_c"),
+                    "condition": raw_day.get("condition", "Unknown"),
+                    "long_phrase": raw_day.get("long_phrase", ""),
+                    "realfeel_f": raw_day.get("realfeel_f"),
+                    "morning": self._process_period(raw_day.get("morning", {})),
+                    "afternoon": self._process_period(raw_day.get("afternoon", {})),
+                },
+                "night": {
+                    "lo_temperature_f": raw_night.get("lo_temperature_f"),
+                    "lo_temperature_c": raw_night.get("lo_temperature_c"),
+                    "condition": raw_night.get("condition", "Unknown"),
+                    "long_phrase": raw_night.get("long_phrase", ""),
+                    "realfeel_f": raw_night.get("realfeel_f"),
+                    "evening": self._process_period(raw_night.get("evening", {})),
+                    "overnight": self._process_period(raw_night.get("overnight", {})),
+                },
             }
             return processed
         except Exception as e:
@@ -57,6 +73,7 @@ class DataProcessor:
             "temperature_f": period_data.get("temperature_f"),
             "temperature_c": period_data.get("temperature_c"),
             "condition": period_data.get("condition", "Unknown"),
+            "long_phrase": period_data.get("long_phrase", ""),
             "realfeel_f": period_data.get("realfeel_f"),
             "humidity": period_data.get("humidity")
         }
@@ -91,31 +108,32 @@ class DataProcessor:
         }
         
         for day in self.processed_data:
-            for period_name in ["morning", "afternoon", "evening", "overnight"]:
-                period = day.get(period_name, {})
-                temp_f = period.get("temperature_f")
-                temp_c = period.get("temperature_c")
-                
-                if temp_f is not None and temp_c is not None:
-                    validation_report["total_checked"] += 1
-                    
-                    # Validate conversion
-                    expected_c = self.fahrenheit_to_celsius(temp_f)
-                    
-                    if abs(expected_c - temp_c) <= TEMP_TOLERANCE:
-                        validation_report["valid_conversions"] += 1
-                    else:
-                        validation_report["invalid_conversions"] += 1
-                        error = {
-                            "date": day.get("date"),
-                            "period": period_name,
-                            "temp_f": temp_f,
-                            "temp_c": temp_c,
-                            "expected_c": expected_c,
-                            "difference": abs(expected_c - temp_c)
-                        }
-                        validation_report["errors"].append(error)
-                        logger.warning(f"Temperature conversion error: {error}")
+            for block_name, sub_periods in (("day", ["morning", "afternoon"]), ("night", ["evening", "overnight"])):
+                block = day.get(block_name, {})
+                for period_name in sub_periods:
+                    period = block.get(period_name, {})
+                    temp_f = period.get("temperature_f")
+                    temp_c = period.get("temperature_c")
+
+                    if temp_f is not None and temp_c is not None:
+                        validation_report["total_checked"] += 1
+
+                        expected_c = self.fahrenheit_to_celsius(temp_f)
+
+                        if abs(expected_c - temp_c) <= TEMP_TOLERANCE:
+                            validation_report["valid_conversions"] += 1
+                        else:
+                            validation_report["invalid_conversions"] += 1
+                            error = {
+                                "date": day.get("date"),
+                                "period": f"{block_name}/{period_name}",
+                                "temp_f": temp_f,
+                                "temp_c": temp_c,
+                                "expected_c": expected_c,
+                                "difference": abs(expected_c - temp_c)
+                            }
+                            validation_report["errors"].append(error)
+                            logger.warning(f"Temperature conversion error: {error}")
         
         logger.info(f"Validation report: {validation_report['total_checked']} checked, "
                    f"{validation_report['valid_conversions']} valid, "
@@ -155,18 +173,20 @@ class DataProcessor:
         humidity_values = []
         
         for day in self.processed_data:
-            for period_name in ["morning", "afternoon", "evening", "overnight"]:
-                period = day.get(period_name, {})
-                
-                if period.get("temperature_f") is not None:
-                    temps_f.append(period["temperature_f"])
-                if period.get("temperature_c") is not None:
-                    temps_c.append(period["temperature_c"])
-                if period.get("humidity") is not None:
-                    humidity_values.append(period["humidity"])
-                
-                condition = period.get("condition", "Unknown")
-                conditions[condition] = conditions.get(condition, 0) + 1
+            for block_name, sub_periods in (("day", ["morning", "afternoon"]), ("night", ["evening", "overnight"])):
+                block = day.get(block_name, {})
+                for period_name in sub_periods:
+                    period = block.get(period_name, {})
+
+                    if period.get("temperature_f") is not None:
+                        temps_f.append(period["temperature_f"])
+                    if period.get("temperature_c") is not None:
+                        temps_c.append(period["temperature_c"])
+                    if period.get("humidity") is not None:
+                        humidity_values.append(period["humidity"])
+
+                    condition = period.get("condition", "Unknown")
+                    conditions[condition] = conditions.get(condition, 0) + 1
         
         stats = {
             "avg_temp_f": round(sum(temps_f) / len(temps_f), 1) if temps_f else None,

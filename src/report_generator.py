@@ -4,7 +4,7 @@ Creates weather forecast summary reports
 """
 
 import logging
-from datetime import datetime
+from datetime import datetime, timezone
 from typing import Dict, List, Optional
 from pathlib import Path
 
@@ -59,31 +59,92 @@ Weather Distribution:
             logger.error(f"Error generating summary: {e}")
             return "Error generating summary"
     
-    def generate_detailed_forecast(self) -> str:
-        """Generate detailed forecast section"""
+    @staticmethod
+    def _fmt_c(fahrenheit) -> str:
+        """Return a formatted Celsius string for a Fahrenheit value, e.g. '(31.1°C)'."""
+        if fahrenheit is None or fahrenheit == "N/A":
+            return ""
         try:
+            c = round((float(fahrenheit) - 32) * 5 / 9, 1)
+            return f" ({c}°C)"
+        except (TypeError, ValueError):
+            return ""
+
+    def _format_period(self, period: Dict, label: str) -> str:
+        """Render a single sub-period block (Morning/Afternoon/Evening/Overnight) indented."""
+        if not period or not any(v is not None for v in period.values()):
+            return ""
+        temp_f = period.get("temperature_f", "N/A")
+        temp_c = period.get("temperature_c", "N/A")
+        condition = period.get("condition", "N/A")
+        long_phrase = period.get("long_phrase", "") or condition
+        realfeel = period.get("realfeel_f", "N/A")
+        humidity = period.get("humidity", "N/A")
+        lines = (
+            f"\n      [ {label} ]\n"
+            f"        Temperature : {temp_f}°F ({temp_c}°C)\n"
+            f"        Description : {long_phrase}\n"
+            f"        RealFeel    : {realfeel}°F{self._fmt_c(realfeel)}\n"
+            f"        Humidity    : {humidity}%\n"
+        )
+        return lines
+
+    def generate_detailed_forecast(self) -> str:
+        """Generate detailed forecast section.
+
+        For Day 1 only, real-time awareness applies:
+          - If the current local hour is before 18:00 → show both DAY and NIGHT blocks.
+          - If the current local hour is 18:00 or later → show NIGHT block only
+            (the AccuWeather Day block is no longer visible on the website).
+        All subsequent days always show both DAY and NIGHT blocks.
+        """
+        try:
+            current_hour = datetime.now().hour
             detailed = ""
-            
-            for day_index, day in enumerate(self.processed_data, 1):
-                date = day.get("date", f"Day {day_index}")
+
+            for day_entry in self.processed_data:
+                day_index = day_entry.get("day_index", 0)
+                date = day_entry.get("date", f"Day {day_index}")
                 detailed += f"\n{'='*60}\nDAY {day_index}: {date}\n{'='*60}\n"
-                
-                for period_name in ["morning", "afternoon", "evening", "overnight"]:
-                    period = day.get(period_name, {})
-                    
-                    if period and any(period.values()):  # Skip empty periods
-                        temp_f = period.get("temperature_f", "N/A")
-                        temp_c = period.get("temperature_c", "N/A")
-                        condition = period.get("condition", "N/A")
-                        realfeel = period.get("realfeel_f", "N/A")
-                        humidity = period.get("humidity", "N/A")
-                        
-                        detailed += f"\n{period_name.upper()}:\n"
-                        detailed += f"  Temperature: {temp_f}°F ({temp_c}°C)\n"
-                        detailed += f"  Condition: {condition}\n"
-                        detailed += f"  RealFeel: {realfeel}°F\n"
-                        detailed += f"  Humidity: {humidity}%\n"
-            
+
+                # Determine which parent blocks to render
+                show_day_block = not (day_index == 1 and current_hour >= 18)
+
+                # ── DAY block ──────────────────────────────────────────
+                if show_day_block:
+                    day_block = day_entry.get("day", {})
+                    hi_f = day_block.get("hi_temperature_f", "N/A")
+                    hi_c = day_block.get("hi_temperature_c", "N/A")
+                    day_condition = day_block.get("condition", "N/A")
+                    day_realfeel = day_block.get("realfeel_f", "N/A")
+
+                    day_long_phrase = day_block.get("long_phrase", "") or day_condition
+                    detailed += (
+                        f"\n  DAY:\n"
+                        f"    Temperature  : {hi_f}°F ({hi_c}°C)\n"
+                        f"    Main Weather : {day_long_phrase}\n"
+                        f"    RealFeel     : {day_realfeel}°F{self._fmt_c(day_realfeel)}\n"
+                    )
+                    detailed += self._format_period(day_block.get("morning", {}), "MORNING")
+                    detailed += self._format_period(day_block.get("afternoon", {}), "AFTERNOON")
+
+                # ── NIGHT block ────────────────────────────────────────
+                night_block = day_entry.get("night", {})
+                lo_f = night_block.get("lo_temperature_f", "N/A")
+                lo_c = night_block.get("lo_temperature_c", "N/A")
+                night_condition = night_block.get("condition", "N/A")
+                night_realfeel = night_block.get("realfeel_f", "N/A")
+
+                night_long_phrase = night_block.get("long_phrase", "") or night_condition
+                detailed += (
+                    f"\n  NIGHT:\n"
+                    f"    Temperature  : {lo_f}°F ({lo_c}°C)\n"
+                    f"    Main Weather : {night_long_phrase}\n"
+                    f"    RealFeel     : {night_realfeel}°F{self._fmt_c(night_realfeel)}\n"
+                )
+                detailed += self._format_period(night_block.get("evening", {}), "EVENING")
+                detailed += self._format_period(night_block.get("overnight", {}), "OVERNIGHT")
+
             return detailed
         except Exception as e:
             logger.error(f"Error generating detailed forecast: {e}")
@@ -242,59 +303,64 @@ Forecast Range: {self.date_range}
     
     def _generate_html_detailed(self) -> str:
         """Generate HTML detailed forecast"""
+        current_hour = datetime.now().hour
         html = ""
-        for day_index, day in enumerate(self.processed_data, 1):
-            date = day.get("date", f"Day {day_index}")
+        for day_entry in self.processed_data:
+            day_index = day_entry.get("day_index", 0)
+            date = day_entry.get("date", f"Day {day_index}")
             html += f'<div class="day"><h3>Day {day_index}: {date}</h3>'
-            
-            for period_name in ["morning", "afternoon", "evening", "overnight"]:
-                period = day.get(period_name, {})
-                if period and any(period.values()):
-                    temp_f = period.get("temperature_f", "N/A")
-                    temp_c = period.get("temperature_c", "N/A")
-                    condition = period.get("condition", "N/A")
-                    humidity = period.get("humidity", "N/A")
-                    
-                    html += f"""
-                    <div class="period">
-                        <strong>{period_name.upper()}:</strong> 
-                        {temp_f}°F ({temp_c}°C), 
-                        {condition}, 
-                        Humidity: {humidity}%
-                    </div>
-"""
+
+            show_day_block = not (day_index == 1 and current_hour >= 18)
+
+            if show_day_block:
+                day_block = day_entry.get("day", {})
+                rf = day_block.get("realfeel_f", "N/A")
+                dlp = day_block.get("long_phrase", "") or day_block.get("condition", "N/A")
+                html += f'<div class="period"><strong>DAY:</strong> Hi {day_block.get("hi_temperature_f", "N/A")}°F ({day_block.get("hi_temperature_c", "N/A")}°C), {dlp}, RealFeel {rf}°F{self._fmt_c(rf)}</div>'
+                for sub, label in (("morning", "Morning"), ("afternoon", "Afternoon")):
+                    p = day_block.get(sub, {})
+                    if p and any(v is not None for v in p.values()):
+                        plp = p.get("long_phrase", "") or p.get("condition", "N/A")
+                        html += f'<div class="period" style="margin-left:40px"><strong>{label}:</strong> {p.get("temperature_f", "N/A")}°F ({p.get("temperature_c", "N/A")}°C), {plp}, Humidity: {p.get("humidity", "N/A")}%</div>'
+
+            night_block = day_entry.get("night", {})
+            nrf = night_block.get("realfeel_f", "N/A")
+            nlp = night_block.get("long_phrase", "") or night_block.get("condition", "N/A")
+            html += f'<div class="period"><strong>NIGHT:</strong> Lo {night_block.get("lo_temperature_f", "N/A")}°F ({night_block.get("lo_temperature_c", "N/A")}°C), {nlp}, RealFeel {nrf}°F{self._fmt_c(nrf)}</div>'
+            for sub, label in (("evening", "Evening"), ("overnight", "Overnight")):
+                p = night_block.get(sub, {})
+                if p and any(v is not None for v in p.values()):
+                    plp = p.get("long_phrase", "") or p.get("condition", "N/A")
+                    html += f'<div class="period" style="margin-left:40px"><strong>{label}:</strong> {p.get("temperature_f", "N/A")}°F ({p.get("temperature_c", "N/A")}°C), {plp}, Humidity: {p.get("humidity", "N/A")}%</div>'
+
             html += "</div>"
-        
+
         return html
     
     def _generate_html_validation(self) -> str:
         """Generate HTML validation report"""
         if not self.validation_report:
             self.validation_report = self.processor.validate_temperature_conversion()
-        
+
         html = f"""
         <p><strong>Total Checks:</strong> {self.validation_report['total_checked']}</p>
         <p><strong class="valid">Valid:</strong> {self.validation_report['valid_conversions']}</p>
         <p><strong class="error">Invalid:</strong> {self.validation_report['invalid_conversions']}</p>
 """
-        
+
         if self.validation_report['errors']:
-            html += '<table><tr><th>Date</th><th>Period</th><th>F</th><th>C</th><th>Expected C</th><th>Diff</th></tr>'
+            html += '<table><tr><th>Date</th><th>Block/Period</th><th>F</th><th>C</th><th>Expected C</th><th>Diff</th></tr>'
             for error in self.validation_report['errors']:
-                html += f"""
-                <tr>
-                    <td>{error['date']}</td>
-                    <td>{error['period']}</td>
-                    <td>{error['temp_f']}</td>
-                    <td>{error['temp_c']}</td>
-                    <td>{error['expected_c']}</td>
-                    <td class="error">{error['difference']:.2f}</td>
-                </tr>
-"""
+                html += (
+                    f"<tr><td>{error['date']}</td><td>{error['period']}</td>"
+                    f"<td>{error['temp_f']}</td><td>{error['temp_c']}</td>"
+                    f"<td>{error['expected_c']}</td>"
+                    f'<td class="error">{error["difference"]:.2f}</td></tr>'
+                )
             html += '</table>'
         else:
             html += '<p class="valid">✓ All temperature conversions are valid!</p>'
-        
+
         return html
     
     def save_html_report(self, output_dir: Path) -> Optional[str]:

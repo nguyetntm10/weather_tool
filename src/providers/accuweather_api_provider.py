@@ -174,24 +174,56 @@ class AccuWeatherApiProvider(BaseForecastProvider):
             day_condition = day_block.get("IconPhrase") or "Unknown"
             night_condition = night_block.get("IconPhrase") or day_condition
 
+            # LongPhrase is the descriptive sentence shown on AccuWeather (e.g. "Rain most of
+            # the time"). Fall back to ShortPhrase then IconPhrase if not present.
+            day_long_phrase = (
+                day_block.get("LongPhrase")
+                or day_block.get("ShortPhrase")
+                or day_condition
+            )
+            night_long_phrase = (
+                night_block.get("LongPhrase")
+                or night_block.get("ShortPhrase")
+                or night_condition
+            )
+
             day_humidity = self._pick(day_block, "RelativeHumidity", "Average")
             night_humidity = self._pick(night_block, "RelativeHumidity", "Average")
 
-            # AccuWeather only splits Day / Night.
-            # Requirement mapping: Day → Morning + Afternoon, Night → Evening + Overnight
-            morning = self._make_period(temp_min_f, day_condition, realfeel_max_f, day_humidity)
-            afternoon = self._make_period(temp_max_f, day_condition, realfeel_max_f, day_humidity)
-            evening = self._make_period(temp_max_f, night_condition, realfeel_min_f, night_humidity)
-            overnight = self._make_period(temp_min_f, night_condition, realfeel_min_f, night_humidity)
+            # AccuWeather API provides Day and Night as 12-hour blocks.
+            # Each block is represented as a parent summary plus two sub-periods:
+            #   Day   → Morning (low temp) + Afternoon (high temp)
+            #   Night → Evening (high temp) + Overnight (low temp)
+            # The parent Day/Night summary carries: Hi/Lo temperature, condition, RealFeel.
+            # Humidity is only present at the sub-period level (not on the AccuWeather
+            # Day/Night header card), so it is omitted from the parent summary.
+            morning = self._make_period(temp_min_f, day_condition, day_long_phrase, realfeel_max_f, day_humidity)
+            afternoon = self._make_period(temp_max_f, day_condition, day_long_phrase, realfeel_max_f, day_humidity)
+            evening = self._make_period(temp_max_f, night_condition, night_long_phrase, realfeel_min_f, night_humidity)
+            overnight = self._make_period(temp_min_f, night_condition, night_long_phrase, realfeel_min_f, night_humidity)
 
             days.append(
                 {
                     "day_index": index + 1,
                     "date": day_label,
-                    "morning": morning,
-                    "afternoon": afternoon,
-                    "evening": evening,
-                    "overnight": overnight,
+                    "day": {
+                        "hi_temperature_f": self._round(temp_max_f),
+                        "hi_temperature_c": self._f_to_c(temp_max_f),
+                        "condition": day_condition,
+                        "long_phrase": day_long_phrase,
+                        "realfeel_f": self._round(realfeel_max_f),
+                        "morning": morning,
+                        "afternoon": afternoon,
+                    },
+                    "night": {
+                        "lo_temperature_f": self._round(temp_min_f),
+                        "lo_temperature_c": self._f_to_c(temp_min_f),
+                        "condition": night_condition,
+                        "long_phrase": night_long_phrase,
+                        "realfeel_f": self._round(realfeel_min_f),
+                        "evening": evening,
+                        "overnight": overnight,
+                    },
                 }
             )
 
@@ -213,6 +245,7 @@ class AccuWeatherApiProvider(BaseForecastProvider):
         self,
         temperature_f: Optional[float],
         condition: str,
+        long_phrase: str,
         realfeel_f: Optional[float],
         humidity: Optional[float],
     ) -> Dict:
@@ -220,6 +253,7 @@ class AccuWeatherApiProvider(BaseForecastProvider):
             "temperature_f": self._round(temperature_f),
             "temperature_c": self._f_to_c(temperature_f),
             "condition": condition,
+            "long_phrase": long_phrase,
             "realfeel_f": self._round(realfeel_f),
             "humidity": self._round(humidity),
         }
