@@ -1,0 +1,339 @@
+
+================================================================================
+                       WEATHER FORECAST REPORT
+================================================================================
+Generated At: 2026-07-20 00:32:59
+Location: Hanoi
+Forecast Range: Monday, July 20 - Wednesday, July 29
+================================================================================
+
+
+FORECAST SUMMARY
+----------------
+Location: Hanoi
+Days Forecast: 10 days
+Date Range: Monday, July 20 - Wednesday, July 29
+
+Average Temperature: 87.3°F (30.7°C)
+Highest Temperature: 100.0°F on unknown date
+Lowest Temperature: 79.0°F on unknown date
+Average Humidity: 77.4%
+
+Most Common Weather Condition: Showers
+
+Weather Distribution:
+  - Rain: 2 periods
+  - Showers: 10 periods
+  - Mostly cloudy: 2 periods
+  - Thunderstorms: 6 periods
+  - Cloudy: 2 periods
+  - Mostly clear: 4 periods
+  - Mostly cloudy w/ showers: 2 periods
+  - Partly sunny w/ showers: 2 periods
+  - Partly cloudy: 2 periods
+  - Intermittent clouds: 4 periods
+  - Partly cloudy w/ t-storms: 2 periods
+  - Partly sunny w/ t-storms: 2 periods
+
+
+================================================================================
+                         DETAILED FORECAST
+================================================================================
+
+============================================================
+DAY 1: Monday, July 20
+============================================================
+
+MORNING:
+  Temperature: 80.0°F (26.7°C)
+  Condition: Rain
+  RealFeel: 105.0°F
+  Humidity: 77.0%
+
+AFTERNOON:
+  Temperature: 90.0°F (32.2°C)
+  Condition: Rain
+  RealFeel: 105.0°F
+  Humidity: 77.0%
+
+EVENING:
+  Temperature: 90.0°F (32.2°C)
+  Condition: Showers
+  RealFeel: 87.0°F
+  Humidity: 85.0%
+
+OVERNIGHT:
+  Temperature: 80.0°F (26.7°C)
+  Condition: Showers
+  RealFeel: 87.0°F
+  Humidity: 85.0%
+
+============================================================
+DAY 2: Tuesday, July 21
+============================================================
+
+MORNING:
+  Temperature: 81.0°F (27.2°C)
+  Condition: Showers
+  RealFeel: 107.0°F
+  Humidity: 71.0%
+
+AFTERNOON:
+  Temperature: 91.0°F (32.8°C)
+  Condition: Showers
+  RealFeel: 107.0°F
+  Humidity: 71.0%
+
+EVENING:
+  Temperature: 91.0°F (32.8°C)
+  Condition: Mostly cloudy
+  RealFeel: 92.0°F
+  Humidity: 81.0%
+
+OVERNIGHT:
+  Temperature: 81.0°F (27.2°C)
+  Condition: Mostly cloudy
+  RealFeel: 92.0°F
+  Humidity: 81.0%
+
+============================================================
+DAY 3: Wednesday, July 22
+============================================================
+
+MORNING:
+  Temperature: 80.0°F (26.7°C)
+  Condition: Showers
+  RealFeel: 108.0°F
+  Humidity: 66.0%
+
+AFTERNOON:
+  Temperature: 95.0°F (35.0°C)
+  Condition: Showers
+  RealFeel: 108.0°F
+  Humidity: 66.0%
+
+EVENING:
+  Temperature: 95.0°F (35.0°C)
+  Condition: Thunderstorms
+  RealFeel: 88.0°F
+  Humidity: 85.0%
+
+OVERNIGHT:
+  Temperature: 80.0°F (26.7°C)
+  Condition: Thunderstorms
+  RealFeel: 88.0°F
+  Humidity: 85.0%
+
+============================================================
+DAY 4: Thursday, July 23
+============================================================
+
+MORNING:
+  Temperature: 81.0°F (27.2°C)
+  Condition: Thunderstorms
+  RealFeel: 105.0°F
+  Humidity: 70.0%
+
+AFTERNOON:
+  Temperature: 92.0°F (33.3°C)
+  Condition: Thunderstorms
+  RealFeel: 105.0°F
+  Humidity: 70.0%
+
+EVENING:
+  Temperature: 92.0°F (33.3°C)
+  Condition: Thunderstorms
+  RealFeel: 89.0°F
+  Humidity: 85.0%
+
+OVERNIGHT:
+  Temperature: 81.0°F (27.2°C)
+  Condition: Thunderstorms
+  RealFeel: 89.0°F
+  Humidity: 85.0%
+
+============================================================
+DAY 5: Friday, July 24
+============================================================
+
+MORNING:
+  Temperature: 79.0°F (26.1°C)
+  Condition: Showers
+  RealFeel: 104.0°F
+  Humidity: 73.0%
+
+AFTERNOON:
+  Temperature: 90.0°F (32.2°C)
+  Condition: Showers
+  RealFeel: 104.0°F
+  Humidity: 73.0%
+
+EVENING:
+  Temperature: 90.0°F (32.2°C)
+  Condition: Cloudy
+  RealFeel: 85.0°F
+  Humidity: 88.0%
+
+OVERNIGHT:
+  Temperature: 79.0°F (26.1°C)
+  Condition: Cloudy
+  RealFeel: 85.0°F
+  Humidity: 88.0%
+
+============================================================
+DAY 6: Saturday, July 25
+============================================================
+
+MORNING:
+  Temperature: 79.0°F (26.1°C)
+  Condition: Showers
+  RealFeel: 106.0°F
+  Humidity: 71.0%
+
+AFTERNOON:
+  Temperature: 91.0°F (32.8°C)
+  Condition: Showers
+  RealFeel: 106.0°F
+  Humidity: 71.0%
+
+EVENING:
+  Temperature: 91.0°F (32.8°C)
+  Condition: Mostly clear
+  RealFeel: 87.0°F
+  Humidity: 87.0%
+
+OVERNIGHT:
+  Temperature: 79.0°F (26.1°C)
+  Condition: Mostly clear
+  RealFeel: 87.0°F
+  Humidity: 87.0%
+
+============================================================
+DAY 7: Sunday, July 26
+============================================================
+
+MORNING:
+  Temperature: 83.0°F (28.3°C)
+  Condition: Mostly cloudy w/ showers
+  RealFeel: 116.0°F
+  Humidity: 64.0%
+
+AFTERNOON:
+  Temperature: 99.0°F (37.2°C)
+  Condition: Mostly cloudy w/ showers
+  RealFeel: 116.0°F
+  Humidity: 64.0%
+
+EVENING:
+  Temperature: 99.0°F (37.2°C)
+  Condition: Mostly clear
+  RealFeel: 98.0°F
+  Humidity: 77.0%
+
+OVERNIGHT:
+  Temperature: 83.0°F (28.3°C)
+  Condition: Mostly clear
+  RealFeel: 98.0°F
+  Humidity: 77.0%
+
+============================================================
+DAY 8: Monday, July 27
+============================================================
+
+MORNING:
+  Temperature: 82.0°F (27.8°C)
+  Condition: Partly sunny w/ showers
+  RealFeel: 117.0°F
+  Humidity: 65.0%
+
+AFTERNOON:
+  Temperature: 100.0°F (37.8°C)
+  Condition: Partly sunny w/ showers
+  RealFeel: 117.0°F
+  Humidity: 65.0%
+
+EVENING:
+  Temperature: 100.0°F (37.8°C)
+  Condition: Partly cloudy
+  RealFeel: 95.0°F
+  Humidity: 79.0%
+
+OVERNIGHT:
+  Temperature: 82.0°F (27.8°C)
+  Condition: Partly cloudy
+  RealFeel: 95.0°F
+  Humidity: 79.0%
+
+============================================================
+DAY 9: Tuesday, July 28
+============================================================
+
+MORNING:
+  Temperature: 81.0°F (27.2°C)
+  Condition: Intermittent clouds
+  RealFeel: 117.0°F
+  Humidity: 69.0%
+
+AFTERNOON:
+  Temperature: 99.0°F (37.2°C)
+  Condition: Intermittent clouds
+  RealFeel: 117.0°F
+  Humidity: 69.0%
+
+EVENING:
+  Temperature: 99.0°F (37.2°C)
+  Condition: Partly cloudy w/ t-storms
+  RealFeel: 91.0°F
+  Humidity: 82.0%
+
+OVERNIGHT:
+  Temperature: 81.0°F (27.2°C)
+  Condition: Partly cloudy w/ t-storms
+  RealFeel: 91.0°F
+  Humidity: 82.0%
+
+============================================================
+DAY 10: Wednesday, July 29
+============================================================
+
+MORNING:
+  Temperature: 80.0°F (26.7°C)
+  Condition: Partly sunny w/ t-storms
+  RealFeel: 114.0°F
+  Humidity: 82.0%
+
+AFTERNOON:
+  Temperature: 94.0°F (34.4°C)
+  Condition: Partly sunny w/ t-storms
+  RealFeel: 114.0°F
+  Humidity: 82.0%
+
+EVENING:
+  Temperature: 94.0°F (34.4°C)
+  Condition: Intermittent clouds
+  RealFeel: 94.0°F
+  Humidity: 91.0%
+
+OVERNIGHT:
+  Temperature: 80.0°F (26.7°C)
+  Condition: Intermittent clouds
+  RealFeel: 94.0°F
+  Humidity: 91.0%
+
+
+================================================================================
+                       TEMPERATURE VALIDATION
+================================================================================
+
+TEMPERATURE CONVERSION VALIDATION
+----------------------------------
+Total Checks: 40
+Valid Conversions: 40
+Invalid Conversions: 0
+
+✓ All temperature conversions are valid!
+
+
+================================================================================
+                           END OF REPORT
+================================================================================

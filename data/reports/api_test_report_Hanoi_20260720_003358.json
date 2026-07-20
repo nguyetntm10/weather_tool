@@ -1,0 +1,26 @@
+{
+  "location": "Hanoi",
+  "source": "https://www.accuweather.com/en/vn/hanoi/353412/daily-weather-forecast/353412",
+  "date_range": "Monday, July 20 - Wednesday, July 29",
+  "generated_at": "2026-07-20T00:33:58.293084",
+  "total": 3,
+  "passed": 3,
+  "failed": 0,
+  "results": [
+    {
+      "test_name": "smoke_forecast_not_empty",
+      "passed": true,
+      "details": "Returned 10 day(s)"
+    },
+    {
+      "test_name": "contract_schema_required_fields",
+      "passed": true,
+      "details": "All required fields are present"
+    },
+    {
+      "test_name": "business_temperature_consistency",
+      "passed": true,
+      "details": "Validated 40 F/C pair(s) and humidity ranges"
+    }
+  ]
+}

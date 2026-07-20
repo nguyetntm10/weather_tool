@@ -1,0 +1,75 @@
+2026-07-20 00:32:52,124 - root - INFO - ================================================================================
+2026-07-20 00:32:52,124 - root - INFO - Weather Tools Application Started
+2026-07-20 00:32:52,124 - root - INFO - Location: Hanoi
+2026-07-20 00:32:52,124 - root - INFO - Start Time: 2026-07-20 00:32:52.124779
+2026-07-20 00:32:52,124 - root - INFO - ================================================================================
+2026-07-20 00:32:57,982 - root - INFO - User selected: Run weather collection once
+2026-07-20 00:32:57,982 - scheduler - INFO - Running weather scrape once...
+2026-07-20 00:32:57,982 - scheduler - INFO - === Starting scheduled weather collection (Run #1) ===
+2026-07-20 00:32:57,982 - scheduler - INFO - Step 1: Retrieving weather data from AccuWeather API...
+2026-07-20 00:32:57,983 - src.providers.factory - INFO - Building weather provider: accuweather_api
+2026-07-20 00:32:57,984 - src.weather_scraper - INFO - Scraping attempt 1/3
+2026-07-20 00:32:57,984 - src.providers.accuweather_api_provider - INFO - GET http://dataservice.accuweather.com/locations/v1/cities/search?q=Hanoi
+2026-07-20 00:32:59,208 - src.providers.accuweather_api_provider - INFO - GET http://dataservice.accuweather.com/forecasts/v1/daily/10day/353412
+2026-07-20 00:32:59,500 - src.weather_scraper - INFO - Retrieved 10 forecast days
+2026-07-20 00:32:59,500 - scheduler - INFO - Successfully retrieved 10 days of data
+2026-07-20 00:32:59,500 - scheduler - INFO - Source URL: https://www.accuweather.com/en/vn/hanoi/353412/daily-weather-forecast/353412
+2026-07-20 00:32:59,500 - scheduler - INFO - Step 2: Processing and validating data...
+2026-07-20 00:32:59,501 - src.data_processor - INFO - Processed 10 days of data
+2026-07-20 00:32:59,501 - src.data_processor - INFO - Validation report: 40 checked, 40 valid, 0 invalid
+2026-07-20 00:32:59,501 - scheduler - INFO - Processed data - Valid: 40, Invalid: 0
+2026-07-20 00:32:59,501 - scheduler - INFO - Step 3: Saving data to files...
+2026-07-20 00:32:59,502 - src.file_manager - INFO - Raw data saved to /workspaces/weather_tool/data/raw/weather_Hanoi_20260720_003259.json
+2026-07-20 00:32:59,502 - src.file_manager - INFO - Processed data saved to /workspaces/weather_tool/data/processed/weather_Hanoi_20260720_003259.csv
+2026-07-20 00:32:59,502 - scheduler - INFO - Data saved - JSON: /workspaces/weather_tool/data/raw/weather_Hanoi_20260720_003259.json, CSV: /workspaces/weather_tool/data/processed/weather_Hanoi_20260720_003259.csv
+2026-07-20 00:32:59,503 - scheduler - INFO - Step 4: Generating reports...
+2026-07-20 00:32:59,503 - src.data_processor - INFO - Statistics: Avg Temp F=87.3, Avg Temp C=30.7, Most common: Showers
+2026-07-20 00:32:59,503 - src.data_processor - INFO - Validation report: 40 checked, 40 valid, 0 invalid
+2026-07-20 00:32:59,503 - src.report_generator - INFO - Report saved to /workspaces/weather_tool/data/reports/report_Hanoi_20260720_003259.txt
+2026-07-20 00:32:59,504 - src.report_generator - INFO - HTML report saved to /workspaces/weather_tool/data/reports/report_Hanoi_20260720_003259.html
+2026-07-20 00:32:59,504 - scheduler - INFO - Reports generated - TXT: /workspaces/weather_tool/data/reports/report_Hanoi_20260720_003259.txt, HTML: /workspaces/weather_tool/data/reports/report_Hanoi_20260720_003259.html
+2026-07-20 00:32:59,504 - scheduler - INFO - === Scheduled job completed successfully ===
+
+2026-07-20 00:33:57,262 - root - INFO - User selected: Run API tests
+2026-07-20 00:33:57,262 - src.providers.factory - INFO - Building weather provider: accuweather_api
+2026-07-20 00:33:57,262 - src.weather_scraper - INFO - Scraping attempt 1/3
+2026-07-20 00:33:57,263 - src.providers.accuweather_api_provider - INFO - GET http://dataservice.accuweather.com/locations/v1/cities/search?q=Hanoi
+2026-07-20 00:33:58,027 - src.providers.accuweather_api_provider - INFO - GET http://dataservice.accuweather.com/forecasts/v1/daily/10day/353412
+2026-07-20 00:33:58,288 - src.weather_scraper - INFO - Retrieved 10 forecast days
+2026-07-20 00:33:58,293 - src.api_test_runner - INFO - API test report saved: /workspaces/weather_tool/data/reports/api_test_report_Hanoi_20260720_003358.json
+2026-07-20 00:34:00,717 - root - INFO - User selected: Run weather collection once
+2026-07-20 00:34:00,718 - scheduler - INFO - Running weather scrape once...
+2026-07-20 00:34:00,718 - scheduler - INFO - === Starting scheduled weather collection (Run #2) ===
+2026-07-20 00:34:00,718 - scheduler - INFO - Step 1: Retrieving weather data from AccuWeather API...
+2026-07-20 00:34:00,718 - src.providers.factory - INFO - Building weather provider: accuweather_api
+2026-07-20 00:34:00,719 - src.weather_scraper - INFO - Scraping attempt 1/3
+2026-07-20 00:34:00,719 - src.providers.accuweather_api_provider - INFO - GET http://dataservice.accuweather.com/locations/v1/cities/search?q=Hanoi
+2026-07-20 00:34:01,011 - src.providers.accuweather_api_provider - INFO - GET http://dataservice.accuweather.com/forecasts/v1/daily/10day/353412
+2026-07-20 00:34:01,206 - src.weather_scraper - INFO - Retrieved 10 forecast days
+2026-07-20 00:34:01,207 - scheduler - INFO - Successfully retrieved 10 days of data
+2026-07-20 00:34:01,207 - scheduler - INFO - Source URL: https://www.accuweather.com/en/vn/hanoi/353412/daily-weather-forecast/353412
+2026-07-20 00:34:01,207 - scheduler - INFO - Step 2: Processing and validating data...
+2026-07-20 00:34:01,207 - src.data_processor - INFO - Processed 10 days of data
+2026-07-20 00:34:01,207 - src.data_processor - INFO - Validation report: 40 checked, 40 valid, 0 invalid
+2026-07-20 00:34:01,207 - scheduler - INFO - Processed data - Valid: 40, Invalid: 0
+2026-07-20 00:34:01,207 - scheduler - INFO - Step 3: Saving data to files...
+2026-07-20 00:34:01,208 - src.file_manager - INFO - Raw data saved to /workspaces/weather_tool/data/raw/weather_Hanoi_20260720_003401.json
+2026-07-20 00:34:01,209 - src.file_manager - INFO - Processed data saved to /workspaces/weather_tool/data/processed/weather_Hanoi_20260720_003401.csv
+2026-07-20 00:34:01,209 - scheduler - INFO - Data saved - JSON: /workspaces/weather_tool/data/raw/weather_Hanoi_20260720_003401.json, CSV: /workspaces/weather_tool/data/processed/weather_Hanoi_20260720_003401.csv
+2026-07-20 00:34:01,209 - scheduler - INFO - Step 4: Generating reports...
+2026-07-20 00:34:01,209 - src.data_processor - INFO - Statistics: Avg Temp F=87.3, Avg Temp C=30.7, Most common: Showers
+2026-07-20 00:34:01,210 - src.data_processor - INFO - Validation report: 40 checked, 40 valid, 0 invalid
+2026-07-20 00:34:01,210 - src.report_generator - INFO - Report saved to /workspaces/weather_tool/data/reports/report_Hanoi_20260720_003401.txt
+2026-07-20 00:34:01,210 - src.report_generator - INFO - HTML report saved to /workspaces/weather_tool/data/reports/report_Hanoi_20260720_003401.html
+2026-07-20 00:34:01,211 - scheduler - INFO - Reports generated - TXT: /workspaces/weather_tool/data/reports/report_Hanoi_20260720_003401.txt, HTML: /workspaces/weather_tool/data/reports/report_Hanoi_20260720_003401.html
+2026-07-20 00:34:01,211 - scheduler - INFO - === Scheduled job completed successfully ===
+
+2026-07-20 00:34:04,360 - root - INFO - User exited application
+2026-07-20 00:35:33,716 - root - INFO - ================================================================================
+2026-07-20 00:35:33,716 - root - INFO - Weather Tools Application Started
+2026-07-20 00:35:33,717 - root - INFO - Location: Hanoi
+2026-07-20 00:35:33,717 - root - INFO - Start Time: 2026-07-20 00:35:33.717423
+2026-07-20 00:35:33,717 - root - INFO - ================================================================================
+2026-07-20 00:35:37,803 - root - INFO - User selected: View latest data files
+2026-07-20 00:35:44,371 - root - INFO - User selected: View latest reports
+2026-07-20 00:35:52,415 - root - INFO - User exited application
