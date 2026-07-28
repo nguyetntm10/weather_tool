@@ -21,26 +21,9 @@
 
 ---
 
-**2. High-Level Architecture**
+**2. Architecture Overview**
 
-```
-API Request → Provider Layer → Data Processing → Multiple Outputs
-    ↓              ↓               ↓                  ↓
-AccuWeather  Fetch 10-day   Validate F/C      JSON/CSV/HTML/TXT
-   REST API    Forecast     Smoke Tests        Reports + Logs
-```
-
-**Flow:**
-1. `main.py` or `scheduler.py` → Initiates request
-2. `WeatherScraper` (facade) → Coordinates process
-3. `BaseForecastProvider` (abstract) + `AccuWeatherApiProvider` (impl) → Fetches data
-4. `DataProcessor` → Validates data integrity
-5. `FileManager` + `ReportGenerator` → Saves outputs
-6. **Result:** Raw files, processed data, human-readable reports
-
----
-
-**3. System Architecture Diagram**
+**System Architecture & Process Flow:**
 
 ```
 ┌─────────────────────────────────────────────────────────┐
@@ -64,3 +47,12 @@ AccuWeather  Fetch 10-day   Validate F/C      JSON/CSV/HTML/TXT
 │  └─ ReportGenerator (HTML/TXT)                          │
 └─────────────────────────────────────────────────────────┘
 ```
+
+**How It Works - 7 Steps:**
+1. `main.py` or `scheduler.py` → Initiates API request
+2. `WeatherScraper` (facade) → Coordinates process and hides API complexity
+3. `BaseForecastProvider` + `AccuWeatherApiProvider` → Fetches 10-day forecast data
+4. `DataProcessor` → Validates data (smoke tests, schema, F/C conversion, business rules)
+5. `FileManager` → Saves raw JSON and processed CSV
+6. `ReportGenerator` → Creates HTML and text reports
+7. **Result:** Raw, processed, and formatted data ready for use
