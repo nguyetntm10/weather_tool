@@ -1,0 +1,432 @@
+
+================================================================================
+                       WEATHER FORECAST REPORT
+================================================================================
+Generated At: 2026-07-28 02:47:12
+Location: Hanoi
+Forecast Range: Tuesday, July 28 - Thursday, August 06
+================================================================================
+
+
+FORECAST SUMMARY
+----------------
+Location: Hanoi
+Days Forecast: 10 days
+Date Range: Tuesday, July 28 - Thursday, August 06
+
+Average Temperature: 84.5°F (29.2°C)
+Highest Temperature: 93.0°F on unknown date
+Lowest Temperature: 78.0°F on unknown date
+Average Humidity: 84.5%
+
+Most Common Weather Condition: Showers
+
+Weather Distribution:
+  - Thunderstorms: 4 periods
+  - Showers: 16 periods
+  - Mostly cloudy w/ showers: 6 periods
+  - Rain: 12 periods
+  - Cloudy: 2 periods
+
+
+================================================================================
+                         DETAILED FORECAST
+================================================================================
+
+============================================================
+DAY 1: Tuesday, July 28
+============================================================
+
+  DAY:
+    Temperature  : 87.0°F (30.6°C)
+    Main Weather : Cloudy with a stray thunderstorm
+    RealFeel     : 101.0°F (38.3°C)
+
+      [ MORNING ]
+        Temperature : 78.0°F (25.6°C)
+        Description : Cloudy with a stray thunderstorm
+        RealFeel    : 101.0°F (38.3°C)
+        Humidity    : 84.0%
+
+      [ AFTERNOON ]
+        Temperature : 87.0°F (30.6°C)
+        Description : Cloudy with a stray thunderstorm
+        RealFeel    : 101.0°F (38.3°C)
+        Humidity    : 84.0%
+
+  NIGHT:
+    Temperature  : 78.0°F (25.6°C)
+    Main Weather : Cloudy with showers
+    RealFeel     : 84.0°F (28.9°C)
+
+      [ EVENING ]
+        Temperature : 87.0°F (30.6°C)
+        Description : Cloudy with showers
+        RealFeel    : 84.0°F (28.9°C)
+        Humidity    : 94.0%
+
+      [ OVERNIGHT ]
+        Temperature : 78.0°F (25.6°C)
+        Description : Cloudy with showers
+        RealFeel    : 84.0°F (28.9°C)
+        Humidity    : 94.0%
+
+============================================================
+DAY 2: Wednesday, July 29
+============================================================
+
+  DAY:
+    Temperature  : 89.0°F (31.7°C)
+    Main Weather : Mostly cloudy; a morning thunderstorm in parts of the area followed by a little rain in the afternoon
+    RealFeel     : 106.0°F (41.1°C)
+
+      [ MORNING ]
+        Temperature : 78.0°F (25.6°C)
+        Description : Mostly cloudy; a morning thunderstorm in parts of the area followed by a little rain in the afternoon
+        RealFeel    : 106.0°F (41.1°C)
+        Humidity    : 78.0%
+
+      [ AFTERNOON ]
+        Temperature : 89.0°F (31.7°C)
+        Description : Mostly cloudy; a morning thunderstorm in parts of the area followed by a little rain in the afternoon
+        RealFeel    : 106.0°F (41.1°C)
+        Humidity    : 78.0%
+
+  NIGHT:
+    Temperature  : 78.0°F (25.6°C)
+    Main Weather : Mostly cloudy with late-night showers
+    RealFeel     : 86.0°F (30.0°C)
+
+      [ EVENING ]
+        Temperature : 89.0°F (31.7°C)
+        Description : Mostly cloudy with late-night showers
+        RealFeel    : 86.0°F (30.0°C)
+        Humidity    : 91.0%
+
+      [ OVERNIGHT ]
+        Temperature : 78.0°F (25.6°C)
+        Description : Mostly cloudy with late-night showers
+        RealFeel    : 86.0°F (30.0°C)
+        Humidity    : 91.0%
+
+============================================================
+DAY 3: Thursday, July 30
+============================================================
+
+  DAY:
+    Temperature  : 89.0°F (31.7°C)
+    Main Weather : Mainly cloudy; a thunderstorm in spots in the morning followed by a little rain in the afternoon
+    RealFeel     : 104.0°F (40.0°C)
+
+      [ MORNING ]
+        Temperature : 79.0°F (26.1°C)
+        Description : Mainly cloudy; a thunderstorm in spots in the morning followed by a little rain in the afternoon
+        RealFeel    : 104.0°F (40.0°C)
+        Humidity    : 75.0%
+
+      [ AFTERNOON ]
+        Temperature : 89.0°F (31.7°C)
+        Description : Mainly cloudy; a thunderstorm in spots in the morning followed by a little rain in the afternoon
+        RealFeel    : 104.0°F (40.0°C)
+        Humidity    : 75.0%
+
+  NIGHT:
+    Temperature  : 79.0°F (26.1°C)
+    Main Weather : Periods of rain in the evening; otherwise, cloudy most of the time
+    RealFeel     : 86.0°F (30.0°C)
+
+      [ EVENING ]
+        Temperature : 89.0°F (31.7°C)
+        Description : Periods of rain in the evening; otherwise, cloudy most of the time
+        RealFeel    : 86.0°F (30.0°C)
+        Humidity    : 86.0%
+
+      [ OVERNIGHT ]
+        Temperature : 79.0°F (26.1°C)
+        Description : Periods of rain in the evening; otherwise, cloudy most of the time
+        RealFeel    : 86.0°F (30.0°C)
+        Humidity    : 86.0%
+
+============================================================
+DAY 4: Friday, July 31
+============================================================
+
+  DAY:
+    Temperature  : 88.0°F (31.1°C)
+    Main Weather : Rain most of the time
+    RealFeel     : 106.0°F (41.1°C)
+
+      [ MORNING ]
+        Temperature : 78.0°F (25.6°C)
+        Description : Rain most of the time
+        RealFeel    : 106.0°F (41.1°C)
+        Humidity    : 79.0%
+
+      [ AFTERNOON ]
+        Temperature : 88.0°F (31.1°C)
+        Description : Rain most of the time
+        RealFeel    : 106.0°F (41.1°C)
+        Humidity    : 79.0%
+
+  NIGHT:
+    Temperature  : 78.0°F (25.6°C)
+    Main Weather : A little rain in the evening; otherwise, overcast
+    RealFeel     : 86.0°F (30.0°C)
+
+      [ EVENING ]
+        Temperature : 88.0°F (31.1°C)
+        Description : A little rain in the evening; otherwise, overcast
+        RealFeel    : 86.0°F (30.0°C)
+        Humidity    : 92.0%
+
+      [ OVERNIGHT ]
+        Temperature : 78.0°F (25.6°C)
+        Description : A little rain in the evening; otherwise, overcast
+        RealFeel    : 86.0°F (30.0°C)
+        Humidity    : 92.0%
+
+============================================================
+DAY 5: Saturday, August 01
+============================================================
+
+  DAY:
+    Temperature  : 90.0°F (32.2°C)
+    Main Weather : Cloudy with a little rain
+    RealFeel     : 104.0°F (40.0°C)
+
+      [ MORNING ]
+        Temperature : 79.0°F (26.1°C)
+        Description : Cloudy with a little rain
+        RealFeel    : 104.0°F (40.0°C)
+        Humidity    : 80.0%
+
+      [ AFTERNOON ]
+        Temperature : 90.0°F (32.2°C)
+        Description : Cloudy with a little rain
+        RealFeel    : 104.0°F (40.0°C)
+        Humidity    : 80.0%
+
+  NIGHT:
+    Temperature  : 79.0°F (26.1°C)
+    Main Weather : Periods of rain
+    RealFeel     : 88.0°F (31.1°C)
+
+      [ EVENING ]
+        Temperature : 90.0°F (32.2°C)
+        Description : Periods of rain
+        RealFeel    : 88.0°F (31.1°C)
+        Humidity    : 97.0%
+
+      [ OVERNIGHT ]
+        Temperature : 79.0°F (26.1°C)
+        Description : Periods of rain
+        RealFeel    : 88.0°F (31.1°C)
+        Humidity    : 97.0%
+
+============================================================
+DAY 6: Sunday, August 02
+============================================================
+
+  DAY:
+    Temperature  : 89.0°F (31.7°C)
+    Main Weather : Periods of rain
+    RealFeel     : 105.0°F (40.6°C)
+
+      [ MORNING ]
+        Temperature : 78.0°F (25.6°C)
+        Description : Periods of rain
+        RealFeel    : 105.0°F (40.6°C)
+        Humidity    : 83.0%
+
+      [ AFTERNOON ]
+        Temperature : 89.0°F (31.7°C)
+        Description : Periods of rain
+        RealFeel    : 105.0°F (40.6°C)
+        Humidity    : 83.0%
+
+  NIGHT:
+    Temperature  : 78.0°F (25.6°C)
+    Main Weather : Partly to mostly cloudy with a little rain late
+    RealFeel     : 90.0°F (32.2°C)
+
+      [ EVENING ]
+        Temperature : 89.0°F (31.7°C)
+        Description : Partly to mostly cloudy with a little rain late
+        RealFeel    : 90.0°F (32.2°C)
+        Humidity    : 95.0%
+
+      [ OVERNIGHT ]
+        Temperature : 78.0°F (25.6°C)
+        Description : Partly to mostly cloudy with a little rain late
+        RealFeel    : 90.0°F (32.2°C)
+        Humidity    : 95.0%
+
+============================================================
+DAY 7: Monday, August 03
+============================================================
+
+  DAY:
+    Temperature  : 93.0°F (33.9°C)
+    Main Weather : Periods of rain
+    RealFeel     : 110.0°F (43.3°C)
+
+      [ MORNING ]
+        Temperature : 82.0°F (27.8°C)
+        Description : Periods of rain
+        RealFeel    : 110.0°F (43.3°C)
+        Humidity    : 75.0%
+
+      [ AFTERNOON ]
+        Temperature : 93.0°F (33.9°C)
+        Description : Periods of rain
+        RealFeel    : 110.0°F (43.3°C)
+        Humidity    : 75.0%
+
+  NIGHT:
+    Temperature  : 82.0°F (27.8°C)
+    Main Weather : Cloudy with occasional rain and a thunderstorm late
+    RealFeel     : 95.0°F (35.0°C)
+
+      [ EVENING ]
+        Temperature : 93.0°F (33.9°C)
+        Description : Cloudy with occasional rain and a thunderstorm late
+        RealFeel    : 95.0°F (35.0°C)
+        Humidity    : 85.0%
+
+      [ OVERNIGHT ]
+        Temperature : 82.0°F (27.8°C)
+        Description : Cloudy with occasional rain and a thunderstorm late
+        RealFeel    : 95.0°F (35.0°C)
+        Humidity    : 85.0%
+
+============================================================
+DAY 8: Tuesday, August 04
+============================================================
+
+  DAY:
+    Temperature  : 91.0°F (32.8°C)
+    Main Weather : Cloudy
+    RealFeel     : 109.0°F (42.8°C)
+
+      [ MORNING ]
+        Temperature : 81.0°F (27.2°C)
+        Description : Cloudy
+        RealFeel    : 109.0°F (42.8°C)
+        Humidity    : 71.0%
+
+      [ AFTERNOON ]
+        Temperature : 91.0°F (32.8°C)
+        Description : Cloudy
+        RealFeel    : 109.0°F (42.8°C)
+        Humidity    : 71.0%
+
+  NIGHT:
+    Temperature  : 81.0°F (27.2°C)
+    Main Weather : Partly to mostly cloudy and humid; late-night rain
+    RealFeel     : 92.0°F (33.3°C)
+
+      [ EVENING ]
+        Temperature : 91.0°F (32.8°C)
+        Description : Partly to mostly cloudy and humid; late-night rain
+        RealFeel    : 92.0°F (33.3°C)
+        Humidity    : 91.0%
+
+      [ OVERNIGHT ]
+        Temperature : 81.0°F (27.2°C)
+        Description : Partly to mostly cloudy and humid; late-night rain
+        RealFeel    : 92.0°F (33.3°C)
+        Humidity    : 91.0%
+
+============================================================
+DAY 9: Wednesday, August 05
+============================================================
+
+  DAY:
+    Temperature  : 91.0°F (32.8°C)
+    Main Weather : Cloudy with a little rain
+    RealFeel     : 107.0°F (41.7°C)
+
+      [ MORNING ]
+        Temperature : 81.0°F (27.2°C)
+        Description : Cloudy with a little rain
+        RealFeel    : 107.0°F (41.7°C)
+        Humidity    : 75.0%
+
+      [ AFTERNOON ]
+        Temperature : 91.0°F (32.8°C)
+        Description : Cloudy with a little rain
+        RealFeel    : 107.0°F (41.7°C)
+        Humidity    : 75.0%
+
+  NIGHT:
+    Temperature  : 81.0°F (27.2°C)
+    Main Weather : Rain
+    RealFeel     : 92.0°F (33.3°C)
+
+      [ EVENING ]
+        Temperature : 91.0°F (32.8°C)
+        Description : Rain
+        RealFeel    : 92.0°F (33.3°C)
+        Humidity    : 91.0%
+
+      [ OVERNIGHT ]
+        Temperature : 81.0°F (27.2°C)
+        Description : Rain
+        RealFeel    : 92.0°F (33.3°C)
+        Humidity    : 91.0%
+
+============================================================
+DAY 10: Thursday, August 06
+============================================================
+
+  DAY:
+    Temperature  : 89.0°F (31.7°C)
+    Main Weather : Mostly cloudy with a little rain
+    RealFeel     : 107.0°F (41.7°C)
+
+      [ MORNING ]
+        Temperature : 79.0°F (26.1°C)
+        Description : Mostly cloudy with a little rain
+        RealFeel    : 107.0°F (41.7°C)
+        Humidity    : 79.0%
+
+      [ AFTERNOON ]
+        Temperature : 89.0°F (31.7°C)
+        Description : Mostly cloudy with a little rain
+        RealFeel    : 107.0°F (41.7°C)
+        Humidity    : 79.0%
+
+  NIGHT:
+    Temperature  : 79.0°F (26.1°C)
+    Main Weather : Rain
+    RealFeel     : 88.0°F (31.1°C)
+
+      [ EVENING ]
+        Temperature : 89.0°F (31.7°C)
+        Description : Rain
+        RealFeel    : 88.0°F (31.1°C)
+        Humidity    : 89.0%
+
+      [ OVERNIGHT ]
+        Temperature : 79.0°F (26.1°C)
+        Description : Rain
+        RealFeel    : 88.0°F (31.1°C)
+        Humidity    : 89.0%
+
+
+================================================================================
+                       TEMPERATURE VALIDATION
+================================================================================
+
+TEMPERATURE CONVERSION VALIDATION
+----------------------------------
+Total Checks: 40
+Valid Conversions: 40
+Invalid Conversions: 0
+
+✓ All temperature conversions are valid!
+
+
+================================================================================
+                           END OF REPORT
+================================================================================

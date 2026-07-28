@@ -1,0 +1,41 @@
+date,period,temp_f,temp_c,condition,realfeel_f,humidity
+"Tuesday, July 28",Morning,78.0,25.6,Thunderstorms,101.0,84.0
+"Tuesday, July 28",Afternoon,87.0,30.6,Thunderstorms,101.0,84.0
+"Tuesday, July 28",Evening,87.0,30.6,Showers,84.0,94.0
+"Tuesday, July 28",Overnight,78.0,25.6,Showers,84.0,94.0
+"Wednesday, July 29",Morning,78.0,25.6,Thunderstorms,106.0,78.0
+"Wednesday, July 29",Afternoon,89.0,31.7,Thunderstorms,106.0,78.0
+"Wednesday, July 29",Evening,89.0,31.7,Mostly cloudy w/ showers,86.0,91.0
+"Wednesday, July 29",Overnight,78.0,25.6,Mostly cloudy w/ showers,86.0,91.0
+"Thursday, July 30",Morning,79.0,26.1,Showers,104.0,75.0
+"Thursday, July 30",Afternoon,89.0,31.7,Showers,104.0,75.0
+"Thursday, July 30",Evening,89.0,31.7,Showers,86.0,86.0
+"Thursday, July 30",Overnight,79.0,26.1,Showers,86.0,86.0
+"Friday, July 31",Morning,78.0,25.6,Rain,106.0,79.0
+"Friday, July 31",Afternoon,88.0,31.1,Rain,106.0,79.0
+"Friday, July 31",Evening,88.0,31.1,Showers,86.0,92.0
+"Friday, July 31",Overnight,78.0,25.6,Showers,86.0,92.0
+"Saturday, August 01",Morning,79.0,26.1,Showers,104.0,80.0
+"Saturday, August 01",Afternoon,90.0,32.2,Showers,104.0,80.0
+"Saturday, August 01",Evening,90.0,32.2,Rain,88.0,97.0
+"Saturday, August 01",Overnight,79.0,26.1,Rain,88.0,97.0
+"Sunday, August 02",Morning,78.0,25.6,Rain,105.0,83.0
+"Sunday, August 02",Afternoon,89.0,31.7,Rain,105.0,83.0
+"Sunday, August 02",Evening,89.0,31.7,Mostly cloudy w/ showers,90.0,95.0
+"Sunday, August 02",Overnight,78.0,25.6,Mostly cloudy w/ showers,90.0,95.0
+"Monday, August 03",Morning,82.0,27.8,Rain,110.0,75.0
+"Monday, August 03",Afternoon,93.0,33.9,Rain,110.0,75.0
+"Monday, August 03",Evening,93.0,33.9,Showers,95.0,85.0
+"Monday, August 03",Overnight,82.0,27.8,Showers,95.0,85.0
+"Tuesday, August 04",Morning,81.0,27.2,Cloudy,109.0,71.0
+"Tuesday, August 04",Afternoon,91.0,32.8,Cloudy,109.0,71.0
+"Tuesday, August 04",Evening,91.0,32.8,Mostly cloudy w/ showers,92.0,91.0
+"Tuesday, August 04",Overnight,81.0,27.2,Mostly cloudy w/ showers,92.0,91.0
+"Wednesday, August 05",Morning,81.0,27.2,Showers,107.0,75.0
+"Wednesday, August 05",Afternoon,91.0,32.8,Showers,107.0,75.0
+"Wednesday, August 05",Evening,91.0,32.8,Rain,92.0,91.0
+"Wednesday, August 05",Overnight,81.0,27.2,Rain,92.0,91.0
+"Thursday, August 06",Morning,79.0,26.1,Showers,107.0,79.0
+"Thursday, August 06",Afternoon,89.0,31.7,Showers,107.0,79.0
+"Thursday, August 06",Evening,89.0,31.7,Rain,88.0,89.0
+"Thursday, August 06",Overnight,79.0,26.1,Rain,88.0,89.0

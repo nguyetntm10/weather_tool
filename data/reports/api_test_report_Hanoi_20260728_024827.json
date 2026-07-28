@@ -1,8 +1,8 @@
 {
   "location": "Hanoi",
   "source": "https://www.accuweather.com/en/vn/hanoi/353412/daily-weather-forecast/353412",
-  "date_range": "Monday, July 20 - Wednesday, July 29",
-  "generated_at": "2026-07-20T16:12:44.448834",
+  "date_range": "Tuesday, July 28 - Thursday, August 06",
+  "generated_at": "2026-07-28T02:48:27.733627",
   "total": 3,
   "passed": 3,
   "failed": 0,

@@ -105,8 +105,26 @@ class FileManager:
         for day in processed_data:
             date = day.get("date", "Unknown")
             
-            for period_name in ["morning", "afternoon", "evening", "overnight"]:
-                period = day.get(period_name, {})
+            # Extract day periods (morning, afternoon)
+            day_block = day.get("day", {})
+            for period_name in ["morning", "afternoon"]:
+                period = day_block.get(period_name, {})
+                
+                row = {
+                    "date": date,
+                    "period": period_name.capitalize(),
+                    "temp_f": period.get("temperature_f"),
+                    "temp_c": period.get("temperature_c"),
+                    "condition": period.get("condition", "N/A"),
+                    "realfeel_f": period.get("realfeel_f"),
+                    "humidity": period.get("humidity")
+                }
+                flattened.append(row)
+            
+            # Extract night periods (evening, overnight)
+            night_block = day.get("night", {})
+            for period_name in ["evening", "overnight"]:
+                period = night_block.get(period_name, {})
                 
                 row = {
                     "date": date,
