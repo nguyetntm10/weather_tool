@@ -14,9 +14,5 @@ APScheduler>=3.10.0
 # Utilities
 python-dateutil>=2.8.2
 
-# Testing & Quality
-pytest>=7.4.0
-pytest-cov>=4.1.0
-
 # JSON & Data Formats
 PyYAML>=6.0

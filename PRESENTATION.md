@@ -15,7 +15,7 @@
 - **Execution:** One-time fetch OR hourly scheduled collection
 - **Output:** JSON (raw), CSV (processed), HTML/TXT (reports)
 
-**Tech Stack:** Python 3.9+ | AccuWeather API | APScheduler | Pytest
+**Tech Stack:** Python 3.12 | AccuWeather API | APScheduler
 
 **Key Skills:** API-first testing | Clean architecture | Data validation | Professional reporting
 

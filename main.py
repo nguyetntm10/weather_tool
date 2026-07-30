@@ -50,7 +50,7 @@ def print_banner():
 ║                   Weather Forecast Data Collection                         ║
 ║                      and Reporting System                                  ║
 ║                                                                            ║
-║  Automated weather collection from a public API with validation reporting ║
+║  Automated weather collection from a public API with validation reporting  ║
 ║                                                                            ║
 ╚════════════════════════════════════════════════════════════════════════════╝
 """
@@ -66,12 +66,12 @@ def print_menu():
 ║                          MAIN MENU                                         ║
 ╠════════════════════════════════════════════════════════════════════════════╣
 ║                                                                            ║
-║  1. Run weather collection once                                           ║
-║  2. Start continuous scheduler (runs every 1 hour)                        ║
-║  3. View latest data files                                                ║
-║  4. View latest reports                                                   ║
-║  5. Show scheduler status                                                 ║
-║  6. Run API tests (quick demo)                                            ║
+║  1. Run weather collection once                                            ║
+║  2. Start continuous scheduler (runs every 1 hour)                         ║
+║  3. View latest data files                                                 ║
+║  4. View latest reports                                                    ║
+║  5. Show scheduler status                                                  ║
+║  6. Run API tests (quick demo)                                             ║
 ║  7. Exit                                                                   ║
 ║                                                                            ║
 ╚════════════════════════════════════════════════════════════════════════════╝
